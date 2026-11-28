@@ -28,7 +28,7 @@ Shared look is `css/styles.css`. The header and footer are repeated in each HTML
 
 The header jar is `brand/mark.png`. The homepage screenshot is `brand/fwrap-macos.png`. The tab icon is `favicon.svg`.
 
-The macOS download button points at the FWRAP repository. Change that address in `index.html` when a disk image is ready.
+The macOS download button points at the GitHub release asset `v1.0.0/FWRAP.zip` on this repository. Replace that asset when a new build is ready. The zip is too large to store in this folder: Cloudflare Pages rejects files over 25 MiB.
 
 ## Add another tool
 
