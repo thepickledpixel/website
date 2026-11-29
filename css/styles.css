@@ -221,7 +221,7 @@ h1 {
 
 .feature-examples {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1.2fr 1fr;
   gap: 1.15rem;
   margin-top: 2.6rem;
   text-align: left;
@@ -229,10 +229,6 @@ h1 {
 
 .feature-examples figure {
   margin: 0;
-}
-
-.crop-feature {
-  grid-column: 1 / -1;
 }
 
 .feature-examples img {
