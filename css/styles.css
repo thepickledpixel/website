@@ -303,6 +303,10 @@ h1 {
   color: #111;
 }
 
+.feature-list a {
+  color: inherit;
+}
+
 .split h2.presets-title {
   margin-top: 2.75rem;
 }
