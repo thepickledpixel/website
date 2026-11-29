@@ -201,10 +201,22 @@ h1 {
   gap: 1.15rem;
   margin-top: 1.15rem;
   align-items: start;
+  text-align: left;
 }
 
 .detail-shots .shot {
   margin: 0;
+}
+
+.detail-shots figcaption,
+.feature-examples figcaption {
+  display: inline-block;
+  margin: 0 0 0.6rem;
+  color: #111;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  border-bottom: 0.16em solid var(--lime);
 }
 
 .feature-examples {
@@ -217,16 +229,6 @@ h1 {
 
 .feature-examples figure {
   margin: 0;
-}
-
-.feature-examples figcaption {
-  display: inline-block;
-  margin: 0 0 0.6rem;
-  color: #111;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
-  border-bottom: 0.16em solid var(--lime);
 }
 
 .feature-examples img {
