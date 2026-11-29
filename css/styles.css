@@ -197,7 +197,7 @@ h1 {
 
 .detail-shots {
   display: grid;
-  grid-template-columns: 0.76fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.15rem;
   margin-top: 1.15rem;
   align-items: start;
@@ -209,8 +209,7 @@ h1 {
 }
 
 .detail-shots figcaption,
-.feature-examples figcaption,
-.trim-feature figcaption {
+.feature-examples figcaption {
   display: inline-block;
   margin: 0 0 0.6rem;
   color: #111;
@@ -222,7 +221,7 @@ h1 {
 
 .feature-examples {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr 1fr;
   gap: 1.15rem;
   margin-top: 2.6rem;
   text-align: left;
@@ -232,7 +231,7 @@ h1 {
   margin: 0;
 }
 
-.trim-feature {
+.crop-feature {
   grid-column: 1 / -1;
 }
 
