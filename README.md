@@ -28,7 +28,7 @@ Shared look is `css/styles.css`. The header and footer are repeated in each HTML
 
 The header jar is `brand/mark.png`. The homepage screenshot is `brand/fwrap-macos.png`. The tab icon is `favicon.svg`.
 
-The macOS download button points at `releases/latest/download/FWRAP.zip` on this repository. GitHub redirects that address to the zip on the latest release, so the filename on each release must stay `FWRAP.zip`. The zip is too large to store in this folder: Cloudflare Pages rejects files over 25 MiB.
+The macOS download button looks up the latest GitHub release and downloads the zip attached to it. The filename can include a version, such as `FWRAP-1.1.0.zip`. The zip is too large to store in this folder: Cloudflare Pages rejects files over 25 MiB.
 
 ## Add another tool
 
