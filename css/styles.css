@@ -250,6 +250,12 @@ h1 {
 
 .command-feature {
   grid-column: 1 / -1;
+  justify-self: start;
+  width: 33%;
+}
+
+.command-feature figcaption {
+  display: block;
 }
 
 .feature-examples img {
@@ -417,6 +423,10 @@ h1 {
   .detail-shots,
   .feature-examples {
     grid-template-columns: 1fr;
+  }
+
+  .command-feature {
+    width: 100%;
   }
 
   h1 {
