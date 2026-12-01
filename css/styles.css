@@ -311,6 +311,11 @@ h1 {
   color: #111;
 }
 
+.feature-list strong {
+  font-weight: 800;
+  color: #111;
+}
+
 .feature-list a {
   color: inherit;
 }
