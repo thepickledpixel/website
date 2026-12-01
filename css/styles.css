@@ -249,9 +249,7 @@ h1 {
 }
 
 .command-feature {
-  grid-column: 1 / -1;
-  justify-self: start;
-  width: 33%;
+  grid-column: 1 / 3;
 }
 
 .command-feature figcaption {
@@ -426,6 +424,7 @@ h1 {
   }
 
   .command-feature {
+    grid-column: auto;
     width: 100%;
   }
 
